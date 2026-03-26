@@ -1,34 +1,77 @@
 body {
-    font-family: Arial;
+    font-family: 'Segoe UI', sans-serif;
     margin: 0;
     padding: 0;
-    background: #0f172a;
-    color: white;
+    background: #0a0a0a;
+    color: #fbcfe8;
 }
 
 section {
-    padding: 50px;
+    padding: 60px 20px;
     text-align: center;
 }
 
 .hero {
-    background: linear-gradient(to right, #1e3a8a, #9333ea);
+    background: #111;
+}
+
+.profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #f3dde9;
+    margin-bottom: 20px;
 }
 
 h1 {
-    font-size: 40px;
+    font-size: 42px;
+    color: #f9a8e9;
+}
+
+.quote {
+    font-style: italic;
+}
+
+h2 {
+    color: #f472b6;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #1a1a1a;
+    margin: 10px auto;
+    padding: 10px;
+    width: 200px;
+    border-radius: 10px;
+    border: 1px solid #f472b6;
 }
 
 input, textarea {
     display: block;
     margin: 10px auto;
-    padding: 10px;
+    padding: 12px;
     width: 80%;
+    max-width: 400px;
+    border: none;
+    border-radius: 8px;
+    background: #1a1a1a;
+    color: white;
 }
 
 button {
-    padding: 10px 20px;
-    background: #22c55e;
+    padding: 12px 25px;
+    background: #deadc7;
     border: none;
-    color: white;
+    border-radius: 8px;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #f9a8d4;
 }
