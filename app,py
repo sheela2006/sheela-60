@@ -1,3 +1,10 @@
+from flask import Flask, render_template, request, redirect
+import mysql.connector
+import os
+
+app = Flask(__name__)
+
+# Railway MySQL connection (uses env variables)
 def get_db_connection():
     return mysql.connector.connect(
         host=os.getenv("MYSQLHOST", "localhost"),
